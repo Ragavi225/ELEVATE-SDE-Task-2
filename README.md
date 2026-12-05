@@ -33,28 +33,29 @@ Password: admin
 7. Admin Certificates
 
 
+
 ## Screenshots
 
-### 1. Home Page
-![Home Page](screenshots/home.png)
+### Home Page
+![Home](home.png)
 
-### 2. Request Certificate
-![Request Certificate](screenshots/request.png)
+### Request Certificate
+![Request](request.png)
 
-### 3. Track Application
-![Track Application](screenshots/track.png)
+### Track Application
+![Track](track.png)
 
-### 4. Verify Certificate
-![Verify Certificate](screenshots/verify.png)
+### Verify Certificate
+![Verify](verify.png)
 
-### 5. Admin Login
-![Admin Login](screenshots/admin-login.png)
+### Admin Login
+![Admin Login](admin-login.png)
 
-### 6. Admin Applications
-![Admin Applications](screenshots/admin-applications.png)
+### Admin Applications
+![Admin Applications](admin-application.png)
 
-### 7. Admin Certificates
-![Admin Certificates](screenshots/admin-certificates.png)
+### Admin Certificates
+![Admin Certificates](admin-certificates.png)
 
 
 ## Note
