@@ -52,7 +52,7 @@ Password: admin
 ![Admin Login](admin-login.png)
 
 ### Admin Applications
-![Admin Applications](admin-application.png)
+![Admin Application](admin-application.png)
 
 ### Admin Certificates
 ![Admin Certificates](admin-certificates.png)
