@@ -32,8 +32,30 @@ Password: admin
 6. Admin Applications
 7. Admin Certificates
 
+
 ## Screenshots
-Screenshots of all project pages will be added here.
+
+### 1. Home Page
+![Home Page](screenshots/home.png)
+
+### 2. Request Certificate
+![Request Certificate](screenshots/request.png)
+
+### 3. Track Application
+![Track Application](screenshots/track.png)
+
+### 4. Verify Certificate
+![Verify Certificate](screenshots/verify.png)
+
+### 5. Admin Login
+![Admin Login](screenshots/admin-login.png)
+
+### 6. Admin Applications
+![Admin Applications](screenshots/admin-applications.png)
+
+### 7. Admin Certificates
+![Admin Certificates](screenshots/admin-certificates.png)
+
 
 ## Note
 This project uses dummy data and browser local storage for demonstration. It does not use a backend or database.
