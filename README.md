@@ -33,8 +33,6 @@ Password: admin
 7. Admin Certificates
 
 
-
-
 ## Screenshots
 
 ### Home Page
@@ -53,7 +51,7 @@ Password: admin
 ![Admin Login](admin-login.png)
 
 ### Admin Applications
-![Admin Applications](admin-applications.png)
+![Admin Applications](admin-application.png)
 
 ### Admin Certificates
 ![Admin Certificates](admin-certificates.png)
