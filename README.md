@@ -36,25 +36,13 @@ Password: admin
 
 ## Screenshots
 
-### Home Page
+
 ![Home](home.png)
-
-### Request Certificate
 ![Request](request.png)
-
-### Track Application
 ![Track](track.png)
-
-### Verify Certificate
 ![Verify](verify.png)
-
-### Admin Login
 ![Admin Login](admin-login.png)
-
-### Admin Applications
 ![Admin Application](admin-application.png)
-
-### Admin Certificates
 ![Admin Certificates](admin-certificates.png)
 
 
